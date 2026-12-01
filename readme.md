@@ -25,11 +25,6 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
   <img alt="GitHub" title="Git & GitHub" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </p>
 
-<p align="center">
-  <img src="<img width="480" height="474" alt="3D Stars Sticker by toomanynadias" src="https://github.com/user-attachments/assets/badf45e1-c0ed-4ac7-ade7-38ddd421d324" />
-" alt="Estrela cromada" width="72px" />
-</p>
-
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
