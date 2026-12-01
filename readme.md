@@ -1,19 +1,16 @@
 <img width="2064" height="512" alt="Banner Full-Stack Evelin" src="https://github.com/user-attachments/assets/642b21bf-6460-4cbd-a6c4-cf80a917e2fa" />
 
-
 ---
 
-Olá! Sou a **Evelin Nayara**, graduanda em **Análise e Desenvolvimento de Sistemas** pela **PUCRS** e em busca da minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack**.
+<p>
+  <img src="https://github.com/user-attachments/assets/e99b39bd-394a-427b-8f53-da5c10d0b478" alt="Estrela cromada" width="36px" align="middle" />&nbsp;&nbsp;
+  Olá! Sou a <strong>Evelin Nayara</strong>, graduanda em <strong>Análise e Desenvolvimento de Sistemas</strong> pela <strong>PUCRS</strong> e em busca da minha primeira oportunidade de estágio em <strong>Desenvolvimento Full-Stack</strong>.
+</p>
 
 Gosto de participar de diferentes etapas da construção de aplicações — unindo lógica de programação, organização de dados e arquitetura com cuidado na interface e na experiência do usuário (UI/UX). Aqui compartilho meus projetos práticos, estudos e evolução contínua.
 
-<p>
-  <a href="https://www.linkedin.com/in/evelin-nayara/">
-    <img src="https://img.shields.io/badge/LinkedIn-Evelin%20Nayara-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Evelin Nayara" />
-  </a>
-</p>
-
-**Foco:** Estágio Full-Stack (Porto Alegre/RS — presencial ou híbrido — e remoto)
+- **LinkedIn:** [Evelin Nayara](https://www.linkedin.com/in/evelin-nayara/)
+- **Foco:** Estágio Full-Stack (Porto Alegre/RS — presencial ou híbrido — e remoto)
 
 ---
 
@@ -30,3 +27,9 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
   <img alt="Figma" title="Figma" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />&nbsp;&nbsp;
   <img alt="GitHub" title="Git & GitHub" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </p>
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
+  <img align="center" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake.svg">
+</picture>
