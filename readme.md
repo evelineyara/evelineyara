@@ -11,7 +11,7 @@ Olá! Sou a **Evelin Nayara**, graduanda em **Análise e Desenvolvimento de Sist
 Gosto de participar de diferentes etapas da construção de aplicações — unindo lógica de programação, organização de dados e arquitetura com cuidado na interface e na experiência do usuário (UI/UX). Aqui compartilho meus projetos práticos, estudos e evolução contínua.
 
 * **Foco:** Estágio Full-Stack (Porto Alegre/RS — presencial ou híbrido — e remoto)
-* **Conecte-se:** `✦` [LinkedIn · /evelin-nayara](https://www.linkedin.com/in/evelin-nayara/) `✦` [GitHub · @evelineyara](https://github.com/evelineyara) `✦` [E-mail · evelineyara](mailto:evelineyara@icloud.com)
+* **Conecte-se:** `✦` <code>[LinkedIn · /evelin-nayara](https://www.linkedin.com/in/evelin-nayara/)</code> `✦` <code>[GitHub · @evelineyara](https://github.com/evelineyara)</code> `✦` <code>[E-mail · evelineyara](mailto:evelineyara@icloud.com)</code>
 
 > ✦ *"Construindo soluções do código à interface com clareza, lógica e atenção aos detalhes."*
 
