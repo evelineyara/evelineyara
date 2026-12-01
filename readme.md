@@ -2,10 +2,7 @@
 
 ---
 
-<p>
-  <img src="https://github.com/user-attachments/assets/e99b39bd-394a-427b-8f53-da5c10d0b478" alt="Estrela cromada" width="36px" align="middle" />&nbsp;&nbsp;
-  Olá! Sou a <strong>Evelin Nayara</strong>, graduanda em <strong>Análise e Desenvolvimento de Sistemas</strong> pela <strong>PUCRS</strong> e em busca da minha primeira oportunidade de estágio em <strong>Desenvolvimento Full-Stack</strong>.
-</p>
+Olá! Sou a **Evelin Nayara**, graduanda em **Análise e Desenvolvimento de Sistemas** pela **PUCRS** e em busca da minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack**.
 
 Gosto de participar de diferentes etapas da construção de aplicações — unindo lógica de programação, organização de dados e arquitetura com cuidado na interface e na experiência do usuário (UI/UX). Aqui compartilho meus projetos práticos, estudos e evolução contínua.
 
@@ -26,6 +23,11 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
   <img alt="Oracle" title="SQL / Oracle" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />&nbsp;&nbsp;
   <img alt="Figma" title="Figma" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />&nbsp;&nbsp;
   <img alt="GitHub" title="Git & GitHub" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+</p>
+
+<p align="center">
+  <img src="<img width="480" height="474" alt="3D Stars Sticker by toomanynadias" src="https://github.com/user-attachments/assets/badf45e1-c0ed-4ac7-ade7-38ddd421d324" />
+" alt="Estrela cromada" width="72px" />
 </p>
 
 <picture align="center">
