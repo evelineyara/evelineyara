@@ -11,13 +11,13 @@ Olá! Sou a **Evelin Nayara**, graduanda em **Análise e Desenvolvimento de Sist
 Gosto de participar de diferentes etapas da construção de aplicações — unindo lógica de programação, organização de dados e arquitetura com cuidado na interface e na experiência do usuário (UI/UX). Aqui compartilho meus projetos práticos, estudos e evolução contínua.
 
 * **Foco:** Estágio Full-Stack (Porto Alegre/RS — presencial ou híbrido — e remoto)
-* **Conecte-se:** `✦` <code>[LinkedIn · /evelin-nayara](https://www.linkedin.com/in/evelin-nayara/)</code> `✦` <code>[GitHub · @evelineyara](https://github.com/evelineyara)</code> `✦` <code>[E-mail · evelineyara](mailto:evelineyara@icloud.com)</code>
+* **Conecte-se:** [LinkedIn · /evelin-nayara](https://www.linkedin.com/in/evelin-nayara/) · [GitHub · @evelineyara](https://github.com/evelineyara) · [E-mail · evelineyara](mailto:evelineyara@icloud.com)
 
 > ✦ *"Construindo soluções do código à interface com clareza, lógica e atenção aos detalhes."*
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=8F9191&width=435&lines=%3CLinguagens+%26+Tecnologias%2F%3E" alt="Linguagens & Tecnologias" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=8F9191&width=520&lines=%3CLinguagens+%26+Tecnologias%2F%3E" alt="Linguagens & Tecnologias" /></a>
 
 <p>
   <img alt="HTML5" title="HTML5" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
