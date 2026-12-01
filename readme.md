@@ -1,13 +1,45 @@
 <img width="2064" height="512" alt="Banner Full-Stack Evelin" src="https://github.com/user-attachments/assets/642b21bf-6460-4cbd-a6c4-cf80a917e2fa" />
 
+<br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/evelin-nayara/">
+    <img src="https://img.shields.io/badge/LinkedIn-Evelin%20Nayara-141416?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:evelineyara@icloud.com">
+    <img src="https://img.shields.io/badge/Email-evelineyara-141416?style=for-the-badge&logo=icloud&logoColor=white" alt="E-mail" />
+  </a>
+  <a href="https://github.com/evelineyara">
+    <img src="https://img.shields.io/badge/GitHub-evelineyara-141416?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
 ---
 
-Olá! Sou a **Evelin Nayara**, graduanda em **Análise e Desenvolvimento de Sistemas** pela **PUCRS** e em busca da minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack**.
+### ✦ About Me
 
-Gosto de participar de diferentes etapas da construção de aplicações — unindo lógica de programação, organização de dados e arquitetura com cuidado na interface e na experiência do usuário (UI/UX). Aqui compartilho meus projetos práticos, estudos e evolução contínua.
-
-- **LinkedIn:** [Evelin Nayara](https://www.linkedin.com/in/evelin-nayara/)
-- **Foco:** Estágio Full-Stack (Porto Alegre/RS — presencial ou híbrido — e remoto)
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <ul>
+        <li>✦ Olá! Sou a <strong>Evelin Nayara</strong> — graduanda em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>PUCRS</strong></li>
+        <li>✦ Em busca da minha primeira oportunidade de <strong>estágio em Desenvolvimento Full-Stack</strong> (Porto Alegre/RS — presencial/híbrido — e remoto)</li>
+        <li>✦ Gosto de atuar em todas as etapas da aplicação: lógica de programação, dados, arquitetura e cuidado com <strong>UI/UX</strong></li>
+        <li>✦ Base prática em <strong>HTML, CSS, JavaScript, React, Python, Java, SQL (Oracle), Figma</strong> e <strong>Git/GitHub</strong></li>
+        <li>✦ Compartilhando aqui meus projetos, estudos e evolução contínua</li>
+      </ul>
+      <br/>
+      <blockquote>✦ <em>"Construindo soluções do código à interface com clareza, lógica e atenção aos detalhes."</em></blockquote>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
+        <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake.svg" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -24,13 +56,3 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
   <img alt="Figma" title="Figma" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />&nbsp;&nbsp;
   <img alt="GitHub" title="Git & GitHub" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Nmb24wb3JqN3c1ZjNwb2p2aWU3NHQ1M3B0NWN1Nm9ibGlmYmJ5aiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d6SNnIAv8gFuhnEL9J/giphy.gif" alt="Estrela cromada" width="72px" />
-</p>
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake.svg">
-</picture>
