@@ -25,6 +25,10 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
   <img alt="GitHub" title="Git & GitHub" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </p>
 
+<p align="center">
+  <img src="URL_DO_GIF_AQUI" alt="Estrela cromada" width="72px" />
+</p>
+
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evelineyara/evelineyara/output/github-contribution-grid-snake-dark.svg">
