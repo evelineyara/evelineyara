@@ -18,7 +18,7 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=8F9191&width=520&lines=%3CLinguagens+%26+Tecnologias%2F%3E" alt="Linguagens & Tecnologias" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=A1A09E&width=435&lines=%3CLINGUAGENS+%26+TECNOLOGIAS%2F%3E" alt="Typing SVG" /></a>
 
 <p>
   <img alt="HTML5" title="HTML5" height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
