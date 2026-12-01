@@ -26,7 +26,7 @@ Gosto de participar de diferentes etapas da construção de aplicações — uni
 </p>
 
 <p align="center">
-  <img src="URL_DO_GIF_AQUI" alt="Estrela cromada" width="72px" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Nmb24wb3JqN3c1ZjNwb2p2aWU3NHQ1M3B0NWN1Nm9ibGlmYmJ5aiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d6SNnIAv8gFuhnEL9J/giphy.gif" alt="Estrela cromada" width="72px" />
 </p>
 
 <picture align="center">
