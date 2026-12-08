@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="URL_DA_SUA_IMAGEM" alt="Evelin Nayara - Full-Stack Portfolio" width="600" />
+  <img src="./caminho-do-seu-card.png" alt="Evelin Nayara - Full-Stack Portfolio" width="500" />
 </p>
 
 ## ✦ Sobre
