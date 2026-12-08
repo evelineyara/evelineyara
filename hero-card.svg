@@ -53,7 +53,7 @@
 
   <rect x="45" y="194" width="500" height="58" rx="10" fill="#0D0D0D" fill-opacity="0.75" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
   <text x="62" y="216" fill="#94A3B8" font-family="monospace" font-size="12">evelin@evelineyara:~</text>
-  <text x="62" y="238" fill="#E2E8F0" font-family="monospace" font-size="13">&gt; building web apps & interfaces</text>
+  <text x="62" y="238" fill="#E2E8F0" font-family="monospace" font-size="13">&gt;> building web apps & interfaces</text>
   <rect x="315" y="226" width="8" height="14" fill="#B78DF2" />
 
   <text x="45" y="280" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="1.5">FULL-STACK · FRONT-END UI/UX · BACK-END · BANCO DE DADOS</text>
