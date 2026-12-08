@@ -8,23 +8,22 @@
 Construo aplicações web e interfaces que equilibram lógica estruturada, modelagem de dados e cuidado visual em UI/UX. Atualmente focada em aprimorar arquitetura front-end, orientação a objetos e integração com bancos de dados, buscando minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack** (Porto Alegre/RS — presencial, híbrido ou remoto).
 
 <p>
-  <a href="#projetos">
-    <img src="https://img.shields.io/badge/Projetos_→-231540?style=for-the-badge" alt="Projetos" />
-  </a>
-  <a href="#tecnologias">
-    <img src="https://img.shields.io/badge/Tecnologias_→-231540?style=for-the-badge" alt="Tecnologias" />
-  </a>
-  <a href="https://www.linkedin.com/in/evelin-nayara">
-    <img src="https://img.shields.io/badge/LinkedIn_→-311F73?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="mailto:evelineyara@icloud.com">
-    <img src="https://img.shields.io/badge/Contato_→-0D0D0D?style=for-the-badge" alt="Contato" />
-  </a>
+  <img src="./action-buttons.svg" alt="Ações e Navegação" usemap="#perfil-nav" width="100%" />
+  <map name="perfil-nav">
+    <!-- PROJETOS -> (leva para seus repositórios no GitHub) -->
+    <area shape="rect" coords="1,1,133,41" href="https://github.com/evelineyara?tab=repositories" alt="Projetos" />
+    <!-- STACK -> (rola até a seção Stack & Ferramentas abaixo) -->
+    <area shape="rect" coords="145,1,257,41" href="#stack--ferramentas" alt="Stack & Ferramentas" />
+    <!-- LINKEDIN -> -->
+    <area shape="rect" coords="269,1,405,41" href="https://www.linkedin.com/in/evelin-nayara" alt="LinkedIn" />
+    <!-- E-MAIL -->
+    <area shape="rect" coords="417,1,755,41" href="mailto:evelineyara@icloud.com" alt="E-mail: evelineyara@icloud.com" />
+  </map>
 </p>
 
 ---
 
-### ✦ Stack & Ferramentas <a id="tecnologias"></a>
+## ✦ Stack & Ferramentas
 
 * **Front-End & UI/UX:** `HTML5` · `CSS3` · `JavaScript` · `React.js` · `Figma` · `Miro`
 * **Back-End & Dados:** `Python` · `Java` · `SQL` · `Oracle Live SQL` · `BR Modelo` · `StarUML`
