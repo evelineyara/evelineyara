@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero-card.svg" alt="Evelin Nayara - Full-Stack Portfolio" width="600" />
+  <img src="./hero-card.svg" alt="Evelin Nayara - Full-Stack Portfolio" width="560" />
 </p>
 
 ## ✦ Sobre
