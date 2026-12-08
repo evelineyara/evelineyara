@@ -24,7 +24,6 @@
   <text x="450" y="28" text-anchor="middle" fill="#B78DF2" fill-opacity="0.7" font-family="monospace" font-size="11" letter-spacing="3">FULL-STACK PORTFOLIO</text>
   <line x1="24" y1="42" x2="876" y2="42" stroke="#644BBF" stroke-opacity="0.25" stroke-width="1" />
 
-  
   <path d="M 790 62 A 14 14 0 1 0 806 78 A 11 11 0 1 1 790 62 Z" fill="#B78DF2" fill-opacity="0.85" />
   <circle cx="490" cy="68" r="1.2" fill="#B78DF2" fill-opacity="0.5" />
   <circle cx="585" cy="68" r="1.3" fill="#B78DF2" fill-opacity="0.8" />
@@ -53,8 +52,8 @@
 
   <rect x="45" y="194" width="500" height="58" rx="10" fill="#0D0D0D" fill-opacity="0.75" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
   <text x="62" y="216" fill="#94A3B8" font-family="monospace" font-size="12">evelin@evelineyara:~</text>
-  <text x="62" y="238" fill="#E2E8F0" font-family="monospace" font-size="13">&gt;> building web apps & interfaces</text>
-  <rect x="315" y="226" width="8" height="14" fill="#B78DF2" />
+  <text x="62" y="238" fill="#E2E8F0" font-family="monospace" font-size="13">&gt; building web apps &amp; interfaces</text>
+  <rect x="332" y="226" width="8" height="14" fill="#B78DF2" />
 
   <text x="45" y="280" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="1.5">FULL-STACK · FRONT-END UI/UX · BACK-END · BANCO DE DADOS</text>
 
