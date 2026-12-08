@@ -23,7 +23,7 @@
   <circle cx="28" cy="24" r="4" fill="#644BBF" />
   <circle cx="42" cy="24" r="4" fill="#311F73" />
   <circle cx="56" cy="24" r="4" fill="#B78DF2" />
-  <text x="450" y="28" text-anchor="middle" fill="#B78DF2" fill-opacity="0.7" font-family="monospace" font-size="11" letter-spacing="3">NOCTURNAL OS // FULL-STACK PORTFOLIO</text>
+  <text x="450" y="28" text-anchor="middle" fill="#B78DF2" fill-opacity="0.7" font-family="monospace" font-size="11" letter-spacing="3">FULL-STACK PORTFOLIO</text>
   <line x1="24" y1="42" x2="876" y2="42" stroke="#644BBF" stroke-opacity="0.25" stroke-width="1" />
 
   
@@ -36,10 +36,10 @@
   <text x="820" y="145" fill="#644BBF" font-family="monospace" font-size="14">✦</text>
 
   
-  <text x="45" y="75" fill="#B78DF2" font-family="monospace" font-size="11" letter-spacing="2">DARK MINIMALIST // WEB &amp; UI/UX</text>
+  <text x="45" y="75" fill="#B78DF2" font-family="monospace" font-size="11" letter-spacing="2">WEB &amp; UI/UX</text>
   <text x="45" y="115" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700">oi, eu sou a evelin ✦</text>
   <text x="45" y="142" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Evelin Nayara · estudante de ADS (PUCRS)</text>
-  <text x="45" y="172" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500">unindo lógica de programação, dados e estética dark UI.</text>
+  <text x="45" y="172" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500">unindo lógica de programação, dados e UI/UX.</text>
 
   
   <rect x="45" y="194" width="500" height="58" rx="10" fill="#0D0D0D" fill-opacity="0.75" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
@@ -48,7 +48,7 @@
   <rect x="315" y="226" width="8" height="14" fill="#B78DF2" />
 
   
-  <text x="45" y="280" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="1.5">FULL-STACK · FRONT-END UI/UX · BANCO DE DADOS</text>
+  <text x="45" y="280" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="1.5">FULL-STACK · FRONT-END UI/UX · BACK-END · BANCO DE DADOS</text>
 
   
   <g transform="translate(675, 95) scale(6)">
