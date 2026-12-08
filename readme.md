@@ -11,17 +11,14 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
   <a href="https://github.com/evelineyara?tab=repositories">
     <img src="./btn-projetos.svg" alt="Projetos" />
   </a>
-  &nbsp;
-  <a href="#-stack--ferramentas">
+  <a href="#stack--ferramentas">
     <img src="./btn-stack.svg" alt="Stack & Ferramentas" />
   </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/evelin-nayara">
     <img src="./btn-linkedin.svg" alt="LinkedIn" />
   </a>
-  &nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=evelineyara@icloud.com">
-  <img src="./btn-email.svg" alt="E-mail" />
+    <img src="./btn-email.svg" alt="E-mail" />
   </a>
 </p>
 
@@ -29,11 +26,11 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
 
 ## ✦ Stack & Ferramentas
 
-* **Front-End & UI/UX**<br>
+- **Front-End & UI/UX**<br>
   `HTML5` · `CSS3` · `JavaScript` · `React.js` · `Figma` · `Miro`
 
-* **Back-End & Dados**<br>
+- **Back-End & Dados**<br>
   `Python` · `Java` · `SQL` · `Oracle Live SQL` · `BR Modelo` · `StarUML`
 
-* **Ambiente & Fluxo**<br>
+- **Ambiente & Fluxo**<br>
   `Git` · `GitHub` · `VS Code` · `Node.js` · `Scrum / Kanban`
