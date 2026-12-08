@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero-card.svg" alt="Evelin Nayara - Nocturnal OS" width="100%" />
+  <img src="URL_DA_SUA_IMAGEM" alt="Evelin Nayara - Full-Stack Portfolio" width="600" />
 </p>
 
 ## ✦ Sobre
