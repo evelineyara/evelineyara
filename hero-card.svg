@@ -1,11 +1,11 @@
-<svg viewBox="0 0 600 410" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evelin Nayara - Full-Stack Portfolio">
+<svg viewBox="0 0 760 250" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evelin Nayara - Full-Stack Portfolio">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="600" y2="410" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="760" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D0D0D" />
       <stop offset="55%" stop-color="#170E2B" />
       <stop offset="100%" stop-color="#231540" />
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="600" y2="410" gradientUnits="userSpaceOnUse">
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="760" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#644BBF" stop-opacity="0.85" />
       <stop offset="50%" stop-color="#311F73" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#B78DF2" stop-opacity="0.9" />
@@ -16,69 +16,68 @@
   </defs>
 
   
-  <rect x="2" y="2" width="596" height="406" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
-  <rect x="2" y="2" width="596" height="406" rx="18" fill="url(#grid)" />
+  <rect x="2" y="2" width="756" height="246" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="2" y="2" width="756" height="246" rx="16" fill="url(#grid)" />
 
   
-  <circle cx="24" cy="24" r="4.5" fill="#644BBF" />
-  <circle cx="39" cy="24" r="4.5" fill="#311F73" />
-  <circle cx="54" cy="24" r="4.5" fill="#B78DF2" />
-  <text x="300" y="29" text-anchor="middle" fill="#B78DF2" fill-opacity="0.72" font-family="monospace" font-size="11.5" letter-spacing="3">FULL-STACK PORTFOLIO</text>
-  <line x1="20" y1="44" x2="580" y2="44" stroke="#644BBF" stroke-opacity="0.25" stroke-width="1" />
+  <circle cx="22" cy="21" r="4" fill="#644BBF" />
+  <circle cx="36" cy="21" r="4" fill="#311F73" />
+  <circle cx="50" cy="21" r="4" fill="#B78DF2" />
+  <text x="380" y="25" text-anchor="middle" fill="#B78DF2" fill-opacity="0.72" font-family="monospace" font-size="11" letter-spacing="3">FULL-STACK PORTFOLIO</text>
+  <line x1="18" y1="38" x2="742" y2="38" stroke="#644BBF" stroke-opacity="0.25" stroke-width="1" />
 
   
-  <path d="M 526 68 A 14 14 0 1 0 542 84 A 11 11 0 1 1 526 68 Z" fill="#B78DF2" fill-opacity="0.85" />
+  <path d="M 702 54 A 11 11 0 1 0 715 67 A 8.5 8.5 0 1 1 702 54 Z" fill="#B78DF2" fill-opacity="0.85" />
 
-  <circle cx="408" cy="80" r="1.7" fill="#B78DF2" opacity="0.8">
+  <circle cx="548" cy="62" r="1.6" fill="#B78DF2" opacity="0.8">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite" />
   </circle>
-  <circle cx="562" cy="102" r="1.7" fill="#FFFFFF" opacity="0.8">
+  <circle cx="728" cy="84" r="1.6" fill="#FFFFFF" opacity="0.8">
     <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.2s" repeatCount="indefinite" />
   </circle>
-  <circle cx="402" cy="318" r="1.6" fill="#B78DF2" opacity="0.7">
+  <circle cx="542" cy="198" r="1.5" fill="#B78DF2" opacity="0.7">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.8s" repeatCount="indefinite" />
   </circle>
-  <circle cx="542" cy="324" r="1.7" fill="#B78DF2" opacity="0.75">
+  <circle cx="716" cy="204" r="1.6" fill="#B78DF2" opacity="0.75">
     <animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.6s" repeatCount="indefinite" />
   </circle>
-  <circle cx="566" cy="264" r="2" fill="#B78DF2" opacity="0.85">
+  <circle cx="734" cy="154" r="1.8" fill="#B78DF2" opacity="0.85">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite" />
   </circle>
 
-  <text x="392" y="118" fill="#B78DF2" font-family="monospace" font-size="14" opacity="0.9">✦
+  <text x="536" y="88" fill="#B78DF2" font-family="monospace" font-size="12" opacity="0.9">✦
     <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
   </text>
-  <text x="548" y="162" fill="#644BBF" font-family="monospace" font-size="16" opacity="0.9">✦
+  <text x="718" y="122" fill="#644BBF" font-family="monospace" font-size="14" opacity="0.9">✦
     <animate attributeName="opacity" values="1;0.4;1" dur="3.1s" repeatCount="indefinite" />
   </text>
-  <text x="415" y="232" fill="#B78DF2" font-family="monospace" font-size="12" opacity="0.75">✦
+  <text x="556" y="156" fill="#B78DF2" font-family="monospace" font-size="11" opacity="0.75">✦
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.9s" repeatCount="indefinite" />
   </text>
 
   
-  <text x="32" y="82" fill="#B78DF2" font-family="monospace" font-size="12.5" letter-spacing="2">WEB &amp; UI/UX</text>
-  <text x="32" y="132" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">
+  <text x="28" y="64" fill="#B78DF2" font-family="monospace" font-size="11.5" letter-spacing="2">WEB &amp; UI/UX</text>
+  <text x="28" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">
     oi, eu sou a evelin <tspan fill="#E9D5FF">✦<animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite" /></tspan>
   </text>
-  <text x="32" y="168" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="17.5">Evelin Nayara · estudante de ADS (PUCRS)</text>
-  <text x="32" y="202" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="500">unindo lógica de programação, dados e UI/UX.</text>
+  <text x="28" y="128" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Evelin Nayara · estudante de ADS (PUCRS)</text>
+  <text x="28" y="151" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500">unindo lógica de programação, dados e UI/UX.</text>
 
   
-  <rect x="32" y="228" width="365" height="72" rx="11" fill="#0D0D0D" fill-opacity="0.78" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
-  <text x="48" y="254" fill="#94A3B8" font-family="monospace" font-size="13.5">evelin@evelineyara:~</text>
-  <text x="48" y="280" fill="#E2E8F0" font-family="monospace" font-size="14.5">&gt; building web apps &amp; interfaces</text>
-  <rect x="358" y="266" width="9" height="16" fill="#B78DF2">
+  <rect x="28" y="164" width="380" height="46" rx="9" fill="#0D0D0D" fill-opacity="0.78" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
+  <text x="42" y="182" fill="#94A3B8" font-family="monospace" font-size="11.5">evelin@evelineyara:~</text>
+  <text x="42" y="200" fill="#E2E8F0" font-family="monospace" font-size="12.5">&gt; building web apps &amp; interfaces</text>
+  <rect x="336" y="189" width="7.5" height="13" fill="#B78DF2">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite" />
   </rect>
 
   
-  <text x="32" y="344" fill="#94A3B8" font-family="monospace" font-size="12" letter-spacing="1">FULL-STACK · FRONT-END UI/UX</text>
-  <text x="32" y="366" fill="#94A3B8" font-family="monospace" font-size="12" letter-spacing="1">BACK-END · BANCO DE DADOS</text>
+  <text x="28" y="231" fill="#94A3B8" font-family="monospace" font-size="10.5" letter-spacing="1">FULL-STACK · FRONT-END UI/UX · BACK-END · BANCO DE DADOS</text>
 
   
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.2s" repeatCount="indefinite" />
-    <g transform="translate(425, 134) scale(6.2)">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.2s" repeatCount="indefinite" />
+    <g transform="translate(568, 76) scale(5.4)">
       <rect x="7" y="4" width="1" height="2" fill="#644BBF" />
       <rect x="12" y="4" width="1" height="2" fill="#644BBF" />
       <rect x="1" y="3" width="2" height="1" fill="#B78DF2" />
