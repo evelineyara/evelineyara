@@ -43,7 +43,7 @@
 
   
   <rect x="45" y="194" width="500" height="58" rx="10" fill="#0D0D0D" fill-opacity="0.75" stroke="#644BBF" stroke-opacity="0.45" stroke-width="1" />
-  <text x="62" y="216" fill="#94A3B8" font-family="monospace" font-size="12">evelin@nocturnal-os:~</text>
+  <text x="62" y="216" fill="#94A3B8" font-family="monospace" font-size="12">evelin@evelineyara:~</text>
   <text x="62" y="238" fill="#E2E8F0" font-family="monospace" font-size="13">&gt; fullstack_dev.exe em execução</text>
   <rect x="315" y="226" width="8" height="14" fill="#B78DF2" />
 
@@ -74,5 +74,5 @@
     <rect x="8" y="8" width="1" height="2" fill="#F8FAFC" />
     <rect x="11" y="8" width="1" height="2" fill="#F8FAFC" />
   </g>
-  <text x="735" y="235" text-anchor="middle" fill="#B78DF2" fill-opacity="0.75" font-family="monospace" font-size="10" letter-spacing="2">COMPANHEIRO // NIGHT BYTE</text>
+  <text x="735" y="235" text-anchor="middle" fill="#B78DF2" fill-opacity="0.75" font-family="monospace" font-size="10" letter-spacing="2">@EVELINEYARA</text>
 </svg>
