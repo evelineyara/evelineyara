@@ -20,8 +20,8 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
     <img src="./btn-linkedin.svg" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:evelineyara@icloud.com">
-    <img src="./btn-email.svg" alt="E-mail" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=evelineyara@icloud.com">
+  <img src="./btn-email.svg" alt="E-mail" />
   </a>
 </p>
 
