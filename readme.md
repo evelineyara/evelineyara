@@ -8,17 +8,21 @@
 Construo aplicações web e interfaces que equilibram lógica estruturada, modelagem de dados e cuidado visual em UI/UX. Atualmente focada em aprimorar arquitetura front-end, orientação a objetos e integração com bancos de dados, buscando minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack** (Porto Alegre/RS — presencial, híbrido ou remoto).
 
 <p>
-  <img src="./action-buttons.svg" alt="Ações e Navegação" usemap="#perfil-nav" width="100%" />
-  <map name="perfil-nav">
-    <!-- PROJETOS -> (leva para seus repositórios no GitHub) -->
-    <area shape="rect" coords="1,1,133,41" href="https://github.com/evelineyara?tab=repositories" alt="Projetos" />
-    <!-- STACK -> (rola até a seção Stack & Ferramentas abaixo) -->
-    <area shape="rect" coords="145,1,257,41" href="#stack--ferramentas" alt="Stack & Ferramentas" />
-    <!-- LINKEDIN -> -->
-    <area shape="rect" coords="269,1,405,41" href="https://www.linkedin.com/in/evelin-nayara" alt="LinkedIn" />
-    <!-- E-MAIL -->
-    <area shape="rect" coords="417,1,755,41" href="mailto:evelineyara@icloud.com" alt="E-mail: evelineyara@icloud.com" />
-  </map>
+  <a href="https://github.com/evelineyara?tab=repositories">
+    <img src="./btn-projetos.svg" alt="Projetos" />
+  </a>
+  &nbsp;
+  <a href="#-stack--ferramentas">
+    <img src="./btn-stack.svg" alt="Stack & Ferramentas" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/evelin-nayara">
+    <img src="./btn-linkedin.svg" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:evelineyara@icloud.com">
+    <img src="./btn-email.svg" alt="E-mail" />
+  </a>
 </p>
 
 ---
