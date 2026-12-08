@@ -2,7 +2,7 @@
   <img src="./hero-card.svg" alt="Evelin Nayara - Nocturnal OS" width="100%" />
 </p>
 
-## Evelin Nayara
+## Sobre mim
 **Graduanda em Análise e Desenvolvimento de Sistemas (PUCRS) · Desenvolvedora Full-Stack em formação**
 
 Construo aplicações web e interfaces que equilibram lógica estruturada, modelagem de dados e cuidado visual em UI/UX. Atualmente focada em aprimorar arquitetura front-end, orientação a objetos e integração com bancos de dados, buscando minha primeira oportunidade de estágio em **Desenvolvimento Full-Stack** (Porto Alegre/RS — presencial, híbrido ou remoto).
