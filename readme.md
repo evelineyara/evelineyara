@@ -1,14 +1,3 @@
-<div align="right">
-  <a href="#pt">
-    <img src="https://img.shields.io/badge/PT_·_Português-231540?style=for-the-badge&logoColor=B78DF2" alt="Português" />
-  </a>
-  <a href="#en">
-    <img src="https://img.shields.io/badge/EN_·_English-0D0D0D?style=for-the-badge&logoColor=B78DF2" alt="English" />
-  </a>
-</div>
-
-<div id="pt"></div>
-
 <p align="center">
   <img src="./hero-card.svg" alt="Evelin Nayara - Nocturnal OS" width="100%" />
 </p>
