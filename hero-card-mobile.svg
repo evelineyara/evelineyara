@@ -1,0 +1,74 @@
+<svg viewBox="0 0 460 440" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evelin Nayara - Full-Stack Portfolio Mobile">
+  <defs>
+    <linearGradient id="bgGradMob" x1="0" y1="0" x2="460" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D0D" />
+      <stop offset="55%" stop-color="#170E2B" />
+      <stop offset="100%" stop-color="#231540" />
+    </linearGradient>
+    <linearGradient id="borderGradMob" x1="0" y1="0" x2="460" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#644BBF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#311F73" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#B78DF2" stop-opacity="0.95" />
+    </linearGradient>
+    <pattern id="gridMob" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#B78DF2" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="2" y="2" width="456" height="436" rx="18" fill="url(#bgGradMob)" stroke="url(#borderGradMob)" stroke-width="1.8" />
+  <rect x="2" y="2" width="456" height="436" rx="18" fill="url(#gridMob)" />
+
+  
+  <circle cx="24" cy="26" r="5" fill="#644BBF" />
+  <circle cx="40" cy="26" r="5" fill="#311F73" />
+  <circle cx="56" cy="26" r="5" fill="#B78DF2" />
+  <text x="275" y="30" text-anchor="middle" fill="#B78DF2" fill-opacity="0.82" font-family="monospace" font-size="13" letter-spacing="2.5">FULL-STACK PORTFOLIO</text>
+  <line x1="20" y1="46" x2="440" y2="46" stroke="#644BBF" stroke-opacity="0.28" stroke-width="1.2" />
+
+  
+  <text x="26" y="76" fill="#B78DF2" font-family="monospace" font-size="13.5" letter-spacing="2">WEB &amp; UI/UX</text>
+  <text x="26" y="116" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700">
+    oi, eu sou a evelin <tspan fill="#E9D5FF">✦</tspan>
+  </text>
+  <text x="26" y="146" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="17">Evelin Nayara · estudante de ADS (PUCRS)</text>
+  <text x="26" y="172" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="500">unindo lógica de programação, dados e UI/UX.</text>
+
+  
+  <rect x="26" y="192" width="408" height="62" rx="11" fill="#0D0D0D" fill-opacity="0.82" stroke="#644BBF" stroke-opacity="0.5" stroke-width="1.2" />
+  <text x="42" y="215" fill="#94A3B8" font-family="monospace" font-size="13.5">evelin@evelineyara:~</text>
+  <text x="42" y="239" fill="#E2E8F0" font-family="monospace" font-size="15">&gt; building web apps &amp; interfaces</text>
+  <rect x="352" y="227" width="9" height="15" fill="#B78DF2" />
+
+  
+  <g transform="translate(168, 266) scale(6.2)">
+    <rect x="7" y="4" width="1" height="2" fill="#644BBF" />
+    <rect x="12" y="4" width="1" height="2" fill="#644BBF" />
+    <rect x="1" y="3" width="2" height="1" fill="#B78DF2" />
+    <rect x="17" y="3" width="2" height="1" fill="#B78DF2" />
+    <rect x="2" y="4" width="3" height="1" fill="#644BBF" />
+    <rect x="15" y="4" width="3" height="1" fill="#644BBF" />
+    <rect x="1" y="5" width="5" height="2" fill="#311F73" />
+    <rect x="14" y="5" width="5" height="2" fill="#311F73" />
+    <rect x="2" y="7" width="4" height="2" fill="#231540" />
+    <rect x="14" y="7" width="4" height="2" fill="#231540" />
+    <rect x="4" y="9" width="2" height="1" fill="#644BBF" />
+    <rect x="14" y="9" width="2" height="1" fill="#644BBF" />
+    <rect x="6" y="6" width="8" height="6" fill="#231540" />
+    <rect x="7" y="5" width="6" height="1" fill="#311F73" />
+    <rect x="7" y="12" width="6" height="1" fill="#311F73" />
+    <rect x="8" y="8" width="1" height="2" fill="#F8FAFC" />
+    <rect x="11" y="8" width="1" height="2" fill="#F8FAFC" />
+  </g>
+
+  
+  <path d="M 88 292 A 11 11 0 1 0 101 305 A 8.5 8.5 0 1 1 88 292 Z" fill="#B78DF2" fill-opacity="0.85" />
+  <text x="116" y="346" fill="#B78DF2" font-family="monospace" font-size="16" opacity="0.9">✦</text>
+  <text x="336" y="304" fill="#644BBF" font-family="monospace" font-size="18" opacity="0.95">✦</text>
+  <circle cx="352" cy="348" r="2.5" fill="#B78DF2" opacity="0.85" />
+  <circle cx="96" cy="366" r="2.2" fill="#FFFFFF" opacity="0.8" />
+
+  
+  <line x1="26" y1="392" x2="434" y2="392" stroke="#644BBF" stroke-opacity="0.22" stroke-width="1" />
+  <text x="230" y="416" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="12" letter-spacing="0.8">FULL-STACK · FRONT-END UI/UX · BACK-END · DADOS</text>
+</svg>
