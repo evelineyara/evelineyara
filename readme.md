@@ -14,13 +14,13 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
   <a href="https://github.com/evelineyara?tab=repositories">
     <img src="./btn-projetos.svg" alt="Projetos" />
   </a>
-  <a href="#stack--ferramentas">
+  <a href="#-stack--ferramentas">
     <img src="./btn-stack.svg" alt="Stack & Ferramentas" />
   </a>
   <a href="https://www.linkedin.com/in/evelin-nayara">
     <img src="./btn-linkedin.svg" alt="LinkedIn" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=evelineyara@icloud.com">
+  <a href="mailto:evelineyara@icloud.com">
     <img src="./btn-email.svg" alt="E-mail" />
   </a>
 </p>
