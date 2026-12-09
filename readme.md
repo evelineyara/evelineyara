@@ -37,3 +37,6 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
 
 - **Ambiente & Fluxo**<br>
   `Git` · `GitHub` · `VS Code` · `Node.js` · `Scrum / Kanban`
+
+- **Inglês**<br>
+  · `Intermediário`
