@@ -25,6 +25,8 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
   </a>
 </p>
 
+**Contato direto:** `evelineyara@icloud.com`
+
 ---
 
 ## ✦ Stack & Ferramentas
