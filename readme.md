@@ -44,5 +44,8 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
 <br/>
 
 <div align="center">
-  <img src="./footer-card.svg" alt="Encerramento animado - Obrigada pela visita" width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./footer-card-mobile.svg" />
+    <img src="./footer-card.svg" alt="Encerramento animado - Obrigada pela visita" width="100%" />
+  </picture>
 </div>
