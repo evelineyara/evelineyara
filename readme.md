@@ -1,7 +1,6 @@
-<picture>
-  <source media="(max-width: 500px)" srcset="./hero-card-mobile.svg">
+<p align="center">
   <img alt="Hero Card Evelin" src="./hero-card.svg" width="100%">
-</picture>
+</p>
 
 ## ✦ Sobre
 **Graduanda em Análise e Desenvolvimento de Sistemas (PUCRS) · Desenvolvedora Full-Stack em formação**
