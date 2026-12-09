@@ -39,4 +39,4 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
   `Git` · `GitHub` · `VS Code` · `Node.js` · `Scrum / Kanban`
 
 - **Inglês**<br>
-  · `Intermediário`
+  `Intermediário`
