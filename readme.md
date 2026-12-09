@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="./hero-card.svg" alt="Evelin Nayara - Full-Stack Portfolio" width="100%" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./hero-card-mobile.svg">
+  <img alt="Hero Card Evelin" src="./hero-card.svg" width="100%">
+</picture>
 
 ## ✦ Sobre
 **Graduanda em Análise e Desenvolvimento de Sistemas (PUCRS) · Desenvolvedora Full-Stack em formação**
