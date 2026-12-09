@@ -1,5 +1,8 @@
 <p align="center">
-  <img alt="Hero Card Evelin" src="./hero-card.svg" width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./hero-card-mobile.svg">
+    <img alt="Hero Card Evelin" src="./hero-card.svg" width="100%">
+  </picture>
 </p>
 
 ## ✦ Sobre
