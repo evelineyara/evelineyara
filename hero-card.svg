@@ -60,7 +60,7 @@
   <text x="30" y="124" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700">
     oi, eu sou a evelin <tspan fill="#E9D5FF">✦<animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite" /></tspan>
   </text>
-  <text x="30" y="156" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="16">Evelin Nayara · estudante de ADS (PUCRS)</text>
+  <text x="30" y="156" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="16">· estudante de ADS (PUCRS)</text>
   <text x="30" y="184" fill="#B78DF2" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">unindo lógica de programação, dados e UI/UX.</text>
 
   
