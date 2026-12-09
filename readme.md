@@ -40,3 +40,9 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
 
 - **Inglês**<br>
   `Intermediário`
+
+<br/>
+
+<div align="center">
+  <img src="./footer-card.svg" alt="Encerramento animado - Obrigada pela visita" width="100%" />
+</div>
