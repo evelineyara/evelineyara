@@ -35,7 +35,7 @@ Construo aplicações web e interfaces que equilibram lógica estruturada, model
   `HTML5` · `CSS3` · `JavaScript` · `React.js` · `Figma` · `Miro`
 
 - **Back-End & Dados**<br>
-  `Python` · `Java` · `SQL` · `Oracle Live SQL` · `BR Modelo` · `StarUML`
+  `Python` · `SQL` · `Oracle Live SQL` · `BR Modelo` · `StarUML`
 
 - **Ambiente & Fluxo**<br>
   `Git` · `GitHub` · `VS Code` · `Node.js` · `Scrum / Kanban`
